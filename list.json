@@ -1,6 +1,6 @@
 {
   "name": "猫爪 JS 源聚合",
-  "generated_at": "2026-12-20 10:05:46",
+  "generated_at": "2026-12-20 20:58:05",
   "timezone": "Asia/Shanghai",
   "validation": {
     "level": "address_and_js_content",
@@ -10,39 +10,34 @@
   "summary": {
     "total": 18,
     "alive": 17,
-    "unconfirmed": 1,
-    "dead": 0
+    "unconfirmed": 0,
+    "dead": 1
   },
   "changes": [
+    {
+      "id": "wang-er-xiao",
+      "name": "王二小 / 唐三",
+      "change": "JS 包 MD5 已变化（源已更新）"
+    },
     {
       "id": "maflya-v1",
       "name": "maflya v1",
       "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
-      "id": "maflya-v3",
-      "name": "maflya v3",
+      "id": "nitan",
+      "name": "泥潭",
       "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
-      "id": "luyett",
-      "name": "路也迢迢",
-      "change": "新增收录"
-    },
-    {
-      "id": "catbox",
-      "name": "catbox 猫源",
-      "change": "新增收录"
-    },
-    {
-      "id": "mumao",
-      "name": "沐猫源",
-      "change": "新增收录"
+      "id": "caidou",
+      "name": "彩豆猫源",
+      "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
       "id": "limao",
       "name": "狸猫视界",
-      "change": "状态 失效 → 未确认"
+      "change": "状态 未确认 → 失效"
     }
   ],
   "sources": [
@@ -56,10 +51,10 @@
       "config_url": "https://9280.kstore.vip/aiwex.json",
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "主线为作者分发地址；aiwex.json 是配套 TVBox 配置。备用为 Darklessing/catvod 收录的 niuer 包。",
-      "size": 13712,
-      "md5": "e91c410b471e34ed52604bb5bc2b458d",
+      "size": 9308,
+      "md5": "8b74861b63ecf9061879e3e824dbfc6e",
       "declared_md5": "e91c410b471e34ed52604bb5bc2b458d",
-      "md5_match": true,
+      "md5_match": false,
       "site_count": null,
       "runtime_status": "not_run",
       "runtime_detail": "未实跑；本机不执行不可信 JS",
@@ -74,17 +69,18 @@
           "http_status": 200,
           "final_url": "https://9280.kstore.vip/cat/index.js",
           "content_type": "text/javascript",
-          "size": 13712,
-          "md5": "e91c410b471e34ed52604bb5bc2b458d",
+          "size": 9308,
+          "md5": "8b74861b63ecf9061879e3e824dbfc6e",
           "declared_md5": "e91c410b471e34ed52604bb5bc2b458d",
-          "md5_match": true,
+          "md5_match": false,
           "md5_endpoint_http_status": 200,
-          "attempts": 1,
-          "errors": [],
+          "attempts": 2,
+          "errors": [
+            "RemoteDisconnected: Remote end closed connection without response"
+          ],
           "js_markers": [
             "function",
             "globalThis",
-            "module.exports",
             "exports.",
             "require(",
             "'use strict'",
@@ -93,7 +89,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 983,
+          "elapsed_ms": 904,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -116,8 +112,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(24 bytes read)",
-            "IncompleteRead: IncompleteRead(225304 bytes read)"
+            "IncompleteRead: IncompleteRead(8216 bytes read)",
+            "IncompleteRead: IncompleteRead(8216 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -157,7 +153,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 8092,
+          "elapsed_ms": 8851,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -192,14 +188,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1403,
+          "elapsed_ms": 1201,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "无变化"
+      "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
       "id": "lmentor",
@@ -236,8 +232,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(176152 bytes read)",
-            "IncompleteRead: IncompleteRead(192536 bytes read)"
+            "IncompleteRead: IncompleteRead(208920 bytes read)",
+            "IncompleteRead: IncompleteRead(167960 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -277,7 +273,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 9168,
+          "elapsed_ms": 10837,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -321,8 +317,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(229400 bytes read)",
-            "IncompleteRead: IncompleteRead(73752 bytes read)"
+            "IncompleteRead: IncompleteRead(127000 bytes read)",
+            "IncompleteRead: IncompleteRead(159768 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -362,7 +358,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 9639,
+          "elapsed_ms": 9205,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -406,8 +402,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(114712 bytes read)",
-            "IncompleteRead: IncompleteRead(127000 bytes read)"
+            "IncompleteRead: IncompleteRead(151576 bytes read)",
+            "IncompleteRead: IncompleteRead(212992 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -451,7 +447,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2560,
+          "elapsed_ms": 2466,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -470,8 +466,8 @@
       "config_url": null,
       "homepage": "https://www.maflya.com",
       "source_note": "作者站点分发，GitHub 为备用。",
-      "size": 209286,
-      "md5": "eba5b5a3f636bc728ed0877b4099ae89",
+      "size": 177591,
+      "md5": "baf78349dd872433f14159894e0992bf",
       "declared_md5": "275787652078bbd59199ed5613ca6a98",
       "md5_match": false,
       "site_count": null,
@@ -488,13 +484,15 @@
           "http_status": 200,
           "final_url": "https://www.maflya.com/MAfly1/mao/index.js",
           "content_type": "application/javascript",
-          "size": 209286,
-          "md5": "eba5b5a3f636bc728ed0877b4099ae89",
+          "size": 177591,
+          "md5": "baf78349dd872433f14159894e0992bf",
           "declared_md5": "275787652078bbd59199ed5613ca6a98",
           "md5_match": false,
           "md5_endpoint_http_status": 200,
-          "attempts": 1,
-          "errors": [],
+          "attempts": 2,
+          "errors": [
+            "IncompleteRead: IncompleteRead(129922 bytes read)"
+          ],
           "js_markers": [
             "function",
             "Object.defineProperty",
@@ -504,7 +502,6 @@
             "module.exports",
             "exports.",
             "require(",
-            "'use strict'",
             "\"use strict\"",
             "const ",
             "let ",
@@ -512,7 +509,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1211,
+          "elapsed_ms": 1073,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -535,8 +532,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(90136 bytes read)",
-            "IncompleteRead: IncompleteRead(114712 bytes read)"
+            "IncompleteRead: IncompleteRead(196632 bytes read)",
+            "IncompleteRead: IncompleteRead(253976 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -580,7 +577,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 3471,
+          "elapsed_ms": 2259,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -637,7 +634,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1685,
+          "elapsed_ms": 1727,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -660,8 +657,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(229400 bytes read)",
-            "IncompleteRead: IncompleteRead(0 bytes read)"
+            "IncompleteRead: IncompleteRead(196632 bytes read)",
+            "IncompleteRead: IncompleteRead(24600 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -701,14 +698,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 5344,
+          "elapsed_ms": 5311,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "JS 包 MD5 已变化（源已更新）"
+      "change": "无变化"
     },
     {
       "id": "nitan",
@@ -720,9 +717,9 @@
       "config_url": null,
       "homepage": "https://github.com/nitan-tv/nitan",
       "source_note": "nitan-tv/nitan 项目分发，导航标注为纯采集源。",
-      "size": 1481343,
-      "md5": "0afd52da94b1735d01f033e909eaa950",
-      "declared_md5": "0afd52da94b1735d01f033e909eaa950",
+      "size": 1513161,
+      "md5": "590c5bff850cadc61019adb3649a9a6a",
+      "declared_md5": "590c5bff850cadc61019adb3649a9a6a",
       "md5_match": true,
       "site_count": null,
       "runtime_status": "not_run",
@@ -740,13 +737,13 @@
           "content_type": null,
           "size": 0,
           "md5": null,
-          "declared_md5": "0afd52da94b1735d01f033e909eaa950",
+          "declared_md5": "590c5bff850cadc61019adb3649a9a6a",
           "md5_match": false,
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(126588 bytes read)",
-            "IncompleteRead: IncompleteRead(4120 bytes read)"
+            "IncompleteRead: IncompleteRead(106520 bytes read)",
+            "IncompleteRead: IncompleteRead(139288 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -766,9 +763,9 @@
           "http_status": 200,
           "final_url": "https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js",
           "content_type": "text/plain",
-          "size": 1481343,
-          "md5": "0afd52da94b1735d01f033e909eaa950",
-          "declared_md5": "0afd52da94b1735d01f033e909eaa950",
+          "size": 1513161,
+          "md5": "590c5bff850cadc61019adb3649a9a6a",
+          "declared_md5": "590c5bff850cadc61019adb3649a9a6a",
           "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
@@ -790,14 +787,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2268,
+          "elapsed_ms": 2491,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "无变化"
+      "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
       "id": "shenmi",
@@ -834,8 +831,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(20504 bytes read)",
-            "IncompleteRead: IncompleteRead(65536 bytes read)"
+            "IncompleteRead: IncompleteRead(45080 bytes read)",
+            "IncompleteRead: IncompleteRead(24 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -875,7 +872,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6910,
+          "elapsed_ms": 5625,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -919,8 +916,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(102424 bytes read)",
-            "IncompleteRead: IncompleteRead(229376 bytes read)"
+            "IncompleteRead: IncompleteRead(36888 bytes read)",
+            "IncompleteRead: IncompleteRead(90112 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -963,7 +960,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 4575,
+          "elapsed_ms": 2995,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1007,8 +1004,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(122904 bytes read)",
-            "IncompleteRead: IncompleteRead(163864 bytes read)"
+            "IncompleteRead: IncompleteRead(143360 bytes read)",
+            "IncompleteRead: IncompleteRead(122904 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1052,7 +1049,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 3878,
+          "elapsed_ms": 3260,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1091,13 +1088,13 @@
           "content_type": null,
           "size": 0,
           "md5": null,
-          "declared_md5": null,
+          "declared_md5": "90ffde9206f9159599d12e5bbfc01c83",
           "md5_match": false,
-          "md5_endpoint_http_status": null,
+          "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(204824 bytes read)",
-            "IncompleteRead: IncompleteRead(45080 bytes read)"
+            "IncompleteRead: IncompleteRead(90136 bytes read)",
+            "IncompleteRead: IncompleteRead(70388 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1131,7 +1128,7 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 7288,
+          "elapsed_ms": 4880,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1161,7 +1158,7 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6846,
+          "elapsed_ms": 5827,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1180,9 +1177,9 @@
       "config_url": null,
       "homepage": "https://github.com/fiihxrt/cat",
       "source_note": "导航标注为彩豆第三方项目；JS 包体积较大。",
-      "size": 32756970,
-      "md5": "7ba607b62d669deff16f170b21f599f9",
-      "declared_md5": "7ba607b62d669deff16f170b21f599f9",
+      "size": 32857984,
+      "md5": "76543825f030898404467f3796d3ec7e",
+      "declared_md5": "76543825f030898404467f3796d3ec7e",
       "md5_match": true,
       "site_count": null,
       "runtime_status": "not_run",
@@ -1200,13 +1197,13 @@
           "content_type": null,
           "size": 0,
           "md5": null,
-          "declared_md5": "7ba607b62d669deff16f170b21f599f9",
+          "declared_md5": "76543825f030898404467f3796d3ec7e",
           "md5_match": false,
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(24 bytes read)",
-            "IncompleteRead: IncompleteRead(60376 bytes read)"
+            "IncompleteRead: IncompleteRead(0 bytes read)",
+            "IncompleteRead: IncompleteRead(18566 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1226,9 +1223,9 @@
           "http_status": 200,
           "final_url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js",
           "content_type": "text/plain",
-          "size": 32756970,
-          "md5": "7ba607b62d669deff16f170b21f599f9",
-          "declared_md5": "7ba607b62d669deff16f170b21f599f9",
+          "size": 32857984,
+          "md5": "76543825f030898404467f3796d3ec7e",
+          "declared_md5": "76543825f030898404467f3796d3ec7e",
           "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
@@ -1246,14 +1243,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 20193,
+          "elapsed_ms": 20231,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "无变化"
+      "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
       "id": "stymei",
@@ -1307,7 +1304,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2139,
+          "elapsed_ms": 2607,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1321,8 +1318,8 @@
       "name": "雪乃猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "Darklessing/catvod 收录；导航标注很久不更新，入口为 index.config.js.md5。",
@@ -1338,25 +1335,31 @@
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
-          "declared_md5": null,
-          "md5_match": false,
-          "md5_endpoint_http_status": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
+          "content_type": "text/plain",
+          "size": 17424,
+          "md5": "3cd9ce7d7381d539b92c77457a79255c",
+          "declared_md5": "3cd9ce7d7381d539b92c77457a79255c",
+          "md5_match": true,
+          "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(4096 bytes read)",
-            "RemoteDisconnected: Remote end closed connection without response"
+            "IncompleteRead: IncompleteRead(12312 bytes read)"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "module.exports",
+            "let ",
+            "var ",
+            "=>"
+          ],
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 823,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1388,7 +1391,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1896,
+          "elapsed_ms": 1091,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1432,8 +1435,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(258072 bytes read)",
-            "IncompleteRead: IncompleteRead(40984 bytes read)"
+            "IncompleteRead: IncompleteRead(208896 bytes read)",
+            "IncompleteRead: IncompleteRead(233472 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1473,14 +1476,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 11650,
+          "elapsed_ms": 10873,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "新增收录"
+      "change": "无变化"
     },
     {
       "id": "catbox",
@@ -1517,8 +1520,8 @@
           "md5_endpoint_http_status": 200,
           "attempts": 2,
           "errors": [
-            "IncompleteRead: IncompleteRead(172056 bytes read)",
-            "IncompleteRead: IncompleteRead(73752 bytes read)"
+            "IncompleteRead: IncompleteRead(245784 bytes read)",
+            "IncompleteRead: IncompleteRead(159768 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1562,7 +1565,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 5592,
+          "elapsed_ms": 2204,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
@@ -1602,14 +1605,14 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6838,
+          "elapsed_ms": 3179,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "新增收录"
+      "change": "无变化"
     },
     {
       "id": "mumao",
@@ -1647,7 +1650,7 @@
           "attempts": 2,
           "errors": [
             "IncompleteRead: IncompleteRead(0 bytes read)",
-            "IncompleteRead: IncompleteRead(0 bytes read)"
+            "IncompleteRead: IncompleteRead(163840 bytes read)"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1687,20 +1690,20 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 13094,
+          "elapsed_ms": 11955,
           "runtime": {
             "status": "not_run",
             "detail": "未实跑；本机不执行不可信 JS"
           }
         }
       ],
-      "change": "新增收录"
+      "change": "无变化"
     },
     {
       "id": "limao",
       "name": "狸猫视界",
-      "status": "unconfirmed",
-      "status_label": "未确认",
+      "status": "dead",
+      "status_label": "失效",
       "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5",
       "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js",
       "config_url": null,
@@ -1718,12 +1721,12 @@
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
+          "status": "dead",
+          "status_label": "失效（地址不存在）",
+          "failure_kind": "http_not_found",
+          "http_status": 404,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js",
+          "content_type": "text/plain",
           "size": 0,
           "md5": null,
           "declared_md5": null,
@@ -1732,7 +1735,7 @@
           "attempts": 2,
           "errors": [
             "HTTP 404",
-            "RemoteDisconnected: Remote end closed connection without response"
+            "HTTP 404"
           ],
           "js_markers": [],
           "validation_detail": "JS 包体积过小",
@@ -1771,7 +1774,7 @@
           }
         }
       ],
-      "change": "状态 失效 → 未确认"
+      "change": "状态 未确认 → 失效"
     }
   ]
 }
