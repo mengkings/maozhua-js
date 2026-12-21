@@ -1,6 +1,6 @@
 {
   "name": "猫爪 JS 源聚合",
-  "generated_at": "2026-12-21 08:58:06",
+  "generated_at": "2026-12-21 13:29:24",
   "timezone": "Asia/Shanghai",
   "validation": {
     "level": "address_and_js_content",
@@ -15,11 +15,6 @@
   },
   "changes": [
     {
-      "id": "wang-er-xiao",
-      "name": "王二小 / 唐三",
-      "change": "JS 包 MD5 已变化（源已更新）"
-    },
-    {
       "id": "maflya-v1",
       "name": "maflya v1",
       "change": "JS 包 MD5 已变化（源已更新）"
@@ -30,19 +25,9 @@
       "change": "JS 包 MD5 已变化（源已更新）"
     },
     {
-      "id": "nitan",
-      "name": "泥潭",
-      "change": "JS 包 MD5 已变化（源已更新）"
-    },
-    {
       "id": "luyett",
       "name": "路也迢迢",
       "change": "JS 包 MD5 已变化（源已更新）"
-    },
-    {
-      "id": "douer",
-      "name": "豆儿猫源",
-      "change": "状态 活 → 失效"
     }
   ],
   "sources": [
@@ -61,8 +46,8 @@
       "declared_md5": "e91c410b471e34ed52604bb5bc2b458d",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "作者主线",
@@ -93,38 +78,46 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 787,
+          "elapsed_ms": 1145,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
           "label": "备用镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js",
+          "content_type": "text/plain",
+          "size": 6663991,
+          "md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
           "declared_md5": "8a8f9f95f29e4b55ecb8f89cdaef129c",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(20504 bytes read)",
-            "IncompleteRead: IncompleteRead(8216 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "exports.",
+            "require(",
+            "\"use strict\"",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 598,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -157,10 +150,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6088,
+          "elapsed_ms": 198,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -192,22 +185,22 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1287,
+          "elapsed_ms": 87,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
-      "change": "JS 包 MD5 已变化（源已更新）"
+      "change": "无变化"
     },
     {
       "id": "lmentor",
       "name": "Lmentor 猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js",
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "Darklessing/catvod 收录。",
@@ -216,35 +209,43 @@
       "declared_md5": "c9fcb13a0a2942f1d696540f18e2b2f3",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js",
+          "content_type": "text/plain",
+          "size": 10253804,
+          "md5": "c9fcb13a0a2942f1d696540f18e2b2f3",
           "declared_md5": "c9fcb13a0a2942f1d696540f18e2b2f3",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(258048 bytes read)",
-            "IncompleteRead: IncompleteRead(221208 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 962,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -277,10 +278,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6939,
+          "elapsed_ms": 199,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -291,8 +292,8 @@
       "name": "沐辰",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js",
       "config_url": null,
       "homepage": "https://github.com/4TVBox/Cat",
       "source_note": "4TVBox/Cat 项目分发。",
@@ -301,35 +302,47 @@
       "declared_md5": "84b8d21a4d3fe28c524da6c198b47460",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js",
+          "content_type": "text/plain",
+          "size": 1346868,
+          "md5": "84b8d21a4d3fe28c524da6c198b47460",
           "declared_md5": "84b8d21a4d3fe28c524da6c198b47460",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(4096 bytes read)",
-            "IncompleteRead: IncompleteRead(155672 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 299,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -366,10 +379,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1587,
+          "elapsed_ms": 110,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -385,13 +398,13 @@
       "config_url": null,
       "homepage": "https://www.maflya.com",
       "source_note": "作者站点分发，GitHub 为备用。",
-      "size": 116284,
-      "md5": "16fcb3387b45d065bbd92da62783c9be",
+      "size": 1494721,
+      "md5": "275787652078bbd59199ed5613ca6a98",
       "declared_md5": "275787652078bbd59199ed5613ca6a98",
-      "md5_match": false,
+      "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "作者主线",
@@ -403,10 +416,10 @@
           "http_status": 200,
           "final_url": "https://www.maflya.com/MAfly1/mao/index.js",
           "content_type": "application/javascript",
-          "size": 116284,
-          "md5": "16fcb3387b45d065bbd92da62783c9be",
+          "size": 1494721,
+          "md5": "275787652078bbd59199ed5613ca6a98",
           "declared_md5": "275787652078bbd59199ed5613ca6a98",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
           "errors": [],
@@ -418,44 +431,59 @@
             "websiteBundle",
             "module.exports",
             "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
             "const ",
             "let ",
             "var ",
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 796,
+          "elapsed_ms": 187,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
           "label": "备用镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/index.js",
+          "content_type": "text/plain",
+          "size": 1494721,
+          "md5": "275787652078bbd59199ed5613ca6a98",
           "declared_md5": "275787652078bbd59199ed5613ca6a98",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(98328 bytes read)",
-            "IncompleteRead: IncompleteRead(204800 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 321,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -492,10 +520,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1942,
+          "elapsed_ms": 137,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -511,13 +539,13 @@
       "config_url": null,
       "homepage": "https://www.maflya.com",
       "source_note": "作者站点分发，GitHub 为备用。",
-      "size": 1179648,
-      "md5": "70df0486c225dab05853fbbabe07c797",
+      "size": 6468356,
+      "md5": "5e737cb68c60b41888f1d7cd7dbc5cdd",
       "declared_md5": "5349594e237f8fd116ee7e32a0638d06",
       "md5_match": false,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "作者主线",
@@ -529,8 +557,8 @@
           "http_status": 200,
           "final_url": "https://maflya.com/MAfly1/mao/tangs/index.js",
           "content_type": "application/javascript",
-          "size": 1179648,
-          "md5": "70df0486c225dab05853fbbabe07c797",
+          "size": 6468356,
+          "md5": "5e737cb68c60b41888f1d7cd7dbc5cdd",
           "declared_md5": "5349594e237f8fd116ee7e32a0638d06",
           "md5_match": false,
           "md5_endpoint_http_status": 200,
@@ -549,38 +577,46 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2087,
+          "elapsed_ms": 351,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
           "label": "备用镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/tangs/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/tangs/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/tangs/index.js",
+          "content_type": "text/plain",
+          "size": 6468356,
+          "md5": "5e737cb68c60b41888f1d7cd7dbc5cdd",
           "declared_md5": "5349594e237f8fd116ee7e32a0638d06",
           "md5_match": false,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(73752 bytes read)",
-            "IncompleteRead: IncompleteRead(237592 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "exports.",
+            "require(",
+            "\"use strict\"",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 599,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -613,10 +649,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6596,
+          "elapsed_ms": 203,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -627,8 +663,8 @@
       "name": "泥潭",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js",
       "config_url": null,
       "homepage": "https://github.com/nitan-tv/nitan",
       "source_note": "nitan-tv/nitan 项目分发，导航标注为纯采集源。",
@@ -637,35 +673,47 @@
       "declared_md5": "451d584725706a8197e92d980f739c5e",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js",
+          "content_type": "text/plain",
+          "size": 1535408,
+          "md5": "451d584725706a8197e92d980f739c5e",
           "declared_md5": "451d584725706a8197e92d980f739c5e",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(16408 bytes read)",
-            "IncompleteRead: IncompleteRead(159292 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 314,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -702,22 +750,22 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2330,
+          "elapsed_ms": 110,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
-      "change": "JS 包 MD5 已变化（源已更新）"
+      "change": "无变化"
     },
     {
       "id": "shenmi",
       "name": "神秘猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js",
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "Darklessing/catvod 收录的 smdl 包。",
@@ -726,35 +774,43 @@
       "declared_md5": "47b8914aa9f40b714adf47e29d7c2f27",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js",
+          "content_type": "text/plain",
+          "size": 6942792,
+          "md5": "47b8914aa9f40b714adf47e29d7c2f27",
           "declared_md5": "47b8914aa9f40b714adf47e29d7c2f27",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(28672 bytes read)",
-            "IncompleteRead: IncompleteRead(241688 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 648,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -787,10 +843,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6747,
+          "elapsed_ms": 176,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -801,8 +857,8 @@
       "name": "Y佬 JSTV 源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js",
       "config_url": null,
       "homepage": "https://github.com/Yswag/xptv-extensions/tree/jstv",
       "source_note": "Yswag/xptv-extensions 的 jstv 分支。",
@@ -811,35 +867,46 @@
       "declared_md5": "fc0d02309378763dbcb01952f0056919",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js",
+          "content_type": "text/plain",
+          "size": 3723028,
+          "md5": "fc0d02309378763dbcb01952f0056919",
           "declared_md5": "fc0d02309378763dbcb01952f0056919",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(24576 bytes read)",
-            "IncompleteRead: IncompleteRead(57368 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 446,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -875,10 +942,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 5351,
+          "elapsed_ms": 204,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -889,8 +956,8 @@
       "name": "兔兔佬",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js",
       "config_url": null,
       "homepage": "https://github.com/xiaobaitulele/xptv",
       "source_note": "xiaobaitulele/xptv 项目分发。",
@@ -899,35 +966,47 @@
       "declared_md5": "a636b2c8f4ab891d925b49dcd2c1357e",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/jstv/index.js",
+          "content_type": "text/plain",
+          "size": 2579630,
+          "md5": "a636b2c8f4ab891d925b49dcd2c1357e",
           "declared_md5": "a636b2c8f4ab891d925b49dcd2c1357e",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(127000 bytes read)",
-            "IncompleteRead: IncompleteRead(36888 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 454,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -964,10 +1043,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2188,
+          "elapsed_ms": 137,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -978,8 +1057,8 @@
       "name": "潇洒",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js",
       "config_url": null,
       "homepage": "https://github.com/xiaosag/hmtv",
       "source_note": "xiaosag/hmtv 为主线，wangdacui003/hmtv 为同内容备用。",
@@ -988,35 +1067,37 @@
       "declared_md5": "90ffde9206f9159599d12e5bbfc01c83",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "主线镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js",
+          "content_type": "text/plain",
+          "size": 4881418,
+          "md5": "90ffde9206f9159599d12e5bbfc01c83",
           "declared_md5": "90ffde9206f9159599d12e5bbfc01c83",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(24600 bytes read)",
-            "IncompleteRead: IncompleteRead(94232 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "require(",
+            "'use strict'",
+            "const "
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 584,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1043,10 +1124,10 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 5705,
+          "elapsed_ms": 162,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1073,10 +1154,10 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 6246,
+          "elapsed_ms": 182,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1087,8 +1168,8 @@
       "name": "彩豆猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js",
+      "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5",
+      "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js",
       "config_url": null,
       "homepage": "https://github.com/fiihxrt/cat",
       "source_note": "导航标注为彩豆第三方项目；JS 包体积较大。",
@@ -1097,35 +1178,43 @@
       "declared_md5": "76543825f030898404467f3796d3ec7e",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5",
           "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js",
+          "content_type": "text/plain",
+          "size": 32857984,
+          "md5": "76543825f030898404467f3796d3ec7e",
           "declared_md5": "76543825f030898404467f3796d3ec7e",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(12216 bytes read)",
-            "IncompleteRead: IncompleteRead(207932 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 2802,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1158,10 +1247,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 14679,
+          "elapsed_ms": 415,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1182,8 +1271,8 @@
       "declared_md5": "5ff9c8dca55c12bee234b010ae45b9a4",
       "md5_match": false,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "GitHub 直连",
@@ -1219,10 +1308,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2616,
+          "elapsed_ms": 195,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1233,8 +1322,8 @@
       "name": "雪乃猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "Darklessing/catvod 收录；导航标注很久不更新，入口为 index.config.js.md5。",
@@ -1243,35 +1332,39 @@
       "declared_md5": "3cd9ce7d7381d539b92c77457a79255c",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js",
+          "content_type": "text/plain",
+          "size": 17424,
+          "md5": "3cd9ce7d7381d539b92c77457a79255c",
           "declared_md5": "3cd9ce7d7381d539b92c77457a79255c",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(11126 bytes read)",
-            "IncompleteRead: IncompleteRead(4120 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "module.exports",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 122,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1300,10 +1393,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1047,
+          "elapsed_ms": 69,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1314,60 +1407,32 @@
       "name": "路也迢迢",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
+      "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5",
+      "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "以 Lmentor 猫源为底包并新增站点；jixiejishu/md5 导航收录（2.13），Darklessing/catvod 分发，2026-12-19 有更新。",
-      "size": 12118764,
-      "md5": "23694f3531b8537752fdb44c0dafe4dd",
-      "declared_md5": "23694f3531b8537752fdb44c0dafe4dd",
+      "size": 11985518,
+      "md5": "26ffb7c4f918cecd0d016cb2248003cc",
+      "declared_md5": "26ffb7c4f918cecd0d016cb2248003cc",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5",
           "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
-          "declared_md5": "23694f3531b8537752fdb44c0dafe4dd",
-          "md5_match": false,
-          "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(153556 bytes read)",
-            "IncompleteRead: IncompleteRead(49176 bytes read)"
-          ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
-          "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
-          }
-        },
-        {
-          "label": "GitHub 直连",
-          "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5",
-          "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
           "status": "alive",
           "status_label": "地址活 · JS有效（未实跑）",
           "failure_kind": null,
           "http_status": 200,
-          "final_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
+          "final_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
           "content_type": "text/plain",
-          "size": 12118764,
-          "md5": "23694f3531b8537752fdb44c0dafe4dd",
-          "declared_md5": "23694f3531b8537752fdb44c0dafe4dd",
+          "size": 11985518,
+          "md5": "26ffb7c4f918cecd0d016cb2248003cc",
+          "declared_md5": "26ffb7c4f918cecd0d016cb2248003cc",
           "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
@@ -1385,10 +1450,46 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 14575,
+          "elapsed_ms": 770,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
+          }
+        },
+        {
+          "label": "GitHub 直连",
+          "fill_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5",
+          "js_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
+          "content_type": "text/plain",
+          "size": 11985518,
+          "md5": "26ffb7c4f918cecd0d016cb2248003cc",
+          "declared_md5": "26ffb7c4f918cecd0d016cb2248003cc",
+          "md5_match": true,
+          "md5_endpoint_http_status": 200,
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
+          ],
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 176,
+          "runtime": {
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1399,8 +1500,8 @@
       "name": "catbox 猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js",
+      "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js.md5",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js",
       "config_url": null,
       "homepage": "https://github.com/xymn2023/catbox",
       "source_note": "xymn2023/catbox（140 star）分发，stymei 同系包；仓库 2026-06-25 后未更新，稳定性待观察。loveoil/stym-catvod 为同 MD5 同包备用。",
@@ -1409,35 +1510,47 @@
       "declared_md5": "b3024164aaffc1c45879e68f750bfb0f",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js.md5",
           "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js",
+          "content_type": "text/plain",
+          "size": 1494721,
+          "md5": "b3024164aaffc1c45879e68f750bfb0f",
           "declared_md5": "b3024164aaffc1c45879e68f750bfb0f",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(94232 bytes read)",
-            "IncompleteRead: IncompleteRead(159768 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "exports.",
+            "require(",
+            "'use strict'",
+            "\"use strict\"",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 321,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1474,10 +1587,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 3072,
+          "elapsed_ms": 141,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1514,10 +1627,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 2246,
+          "elapsed_ms": 174,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1528,8 +1641,8 @@
       "name": "沐猫源",
       "status": "alive",
       "status_label": "活",
-      "fill_url": "https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5",
-      "js_url": "https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js",
+      "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5",
+      "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js",
       "config_url": null,
       "homepage": "https://github.com/shawun2026/mumao-source",
       "source_note": "shawun2026/mumao-source 分发，2026-12-02 更新；star 较少、社区推荐证据较弱，作为新源观察收录。",
@@ -1538,35 +1651,43 @@
       "declared_md5": "9e769b51e103b3329b9ac9226f79a852",
       "md5_match": true,
       "site_count": null,
-      "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_status": "syntax_ok",
+      "runtime_detail": "GitHub Actions 内 node --check 通过（未实跑）",
       "endpoints": [
         {
           "label": "国内镜像",
           "fill_url": "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5",
           "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js",
-          "status": "unconfirmed",
-          "status_label": "未确认（连不上或被拦截）",
-          "failure_kind": "unreachable",
-          "http_status": null,
-          "final_url": null,
-          "content_type": null,
-          "size": 0,
-          "md5": null,
+          "status": "alive",
+          "status_label": "地址活 · JS有效（未实跑）",
+          "failure_kind": null,
+          "http_status": 200,
+          "final_url": "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js",
+          "content_type": "text/plain",
+          "size": 13010211,
+          "md5": "9e769b51e103b3329b9ac9226f79a852",
           "declared_md5": "9e769b51e103b3329b9ac9226f79a852",
-          "md5_match": false,
+          "md5_match": true,
           "md5_endpoint_http_status": 200,
-          "attempts": 2,
-          "errors": [
-            "IncompleteRead: IncompleteRead(0 bytes read)",
-            "IncompleteRead: IncompleteRead(77848 bytes read)"
+          "attempts": 1,
+          "errors": [],
+          "js_markers": [
+            "function",
+            "Object.defineProperty",
+            "Object.create",
+            "globalThis",
+            "websiteBundle",
+            "module.exports",
+            "const ",
+            "let ",
+            "var ",
+            "=>"
           ],
-          "js_markers": [],
-          "validation_detail": "JS 包体积过小",
-          "elapsed_ms": null,
+          "validation_detail": "JS 特征校验通过",
+          "elapsed_ms": 1182,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         },
         {
@@ -1599,10 +1720,10 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 13286,
+          "elapsed_ms": 597,
           "runtime": {
-            "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "status": "syntax_ok",
+            "detail": "GitHub Actions 内 node --check 通过（未实跑）"
           }
         }
       ],
@@ -1624,7 +1745,7 @@
       "md5_match": false,
       "site_count": null,
       "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_detail": "无 JS 内容可做语法检查",
       "endpoints": [
         {
           "label": "国内镜像",
@@ -1651,7 +1772,7 @@
           "elapsed_ms": null,
           "runtime": {
             "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "detail": "无 JS 内容可做语法检查"
           }
         },
         {
@@ -1679,11 +1800,11 @@
           "elapsed_ms": null,
           "runtime": {
             "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "detail": "无 JS 内容可做语法检查"
           }
         }
       ],
-      "change": "状态 活 → 失效"
+      "change": "无变化"
     },
     {
       "id": "limao",
@@ -1701,7 +1822,7 @@
       "md5_match": false,
       "site_count": null,
       "runtime_status": "not_run",
-      "runtime_detail": "未实跑；本机不执行不可信 JS",
+      "runtime_detail": "无 JS 内容可做语法检查",
       "endpoints": [
         {
           "label": "国内镜像",
@@ -1728,7 +1849,7 @@
           "elapsed_ms": null,
           "runtime": {
             "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "detail": "无 JS 内容可做语法检查"
           }
         },
         {
@@ -1756,7 +1877,7 @@
           "elapsed_ms": null,
           "runtime": {
             "status": "not_run",
-            "detail": "未实跑；本机不执行不可信 JS"
+            "detail": "无 JS 内容可做语法检查"
           }
         }
       ],
