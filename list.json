@@ -1,6 +1,6 @@
 {
   "name": "猫爪 JS 源聚合",
-  "generated_at": "2026-12-31 14:11:02",
+  "generated_at": "2027-01-01 03:48:59",
   "timezone": "Asia/Shanghai",
   "validation": {
     "level": "address_and_js_content",
@@ -68,7 +68,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 368,
+          "elapsed_ms": 409,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -159,7 +159,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 143,
+          "elapsed_ms": 115,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -216,7 +216,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 939,
+          "elapsed_ms": 1247,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -252,7 +252,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 571,
+          "elapsed_ms": 426,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -313,7 +313,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 374,
+          "elapsed_ms": 278,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -353,7 +353,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 311,
+          "elapsed_ms": 234,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -414,7 +414,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 178,
+          "elapsed_ms": 157,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -454,7 +454,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 419,
+          "elapsed_ms": 267,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -494,7 +494,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 224,
+          "elapsed_ms": 158,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -551,7 +551,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 251,
+          "elapsed_ms": 380,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -587,7 +587,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 667,
+          "elapsed_ms": 979,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -623,7 +623,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 389,
+          "elapsed_ms": 331,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -684,7 +684,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 335,
+          "elapsed_ms": 339,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -724,7 +724,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 178,
+          "elapsed_ms": 294,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -781,7 +781,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 779,
+          "elapsed_ms": 869,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -817,7 +817,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 360,
+          "elapsed_ms": 292,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -877,7 +877,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 763,
+          "elapsed_ms": 475,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -916,7 +916,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 256,
+          "elapsed_ms": 138,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -977,7 +977,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 614,
+          "elapsed_ms": 693,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1017,7 +1017,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 160,
+          "elapsed_ms": 213,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1068,7 +1068,7 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 660,
+          "elapsed_ms": 1039,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1098,7 +1098,7 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 172,
+          "elapsed_ms": 204,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1128,7 +1128,7 @@
             "const "
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 381,
+          "elapsed_ms": 358,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1185,7 +1185,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 3045,
+          "elapsed_ms": 3645,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1221,7 +1221,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 609,
+          "elapsed_ms": 627,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1282,7 +1282,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 285,
+          "elapsed_ms": 277,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1301,9 +1301,9 @@
       "config_url": null,
       "homepage": "https://github.com/Darklessing/catvod",
       "source_note": "以 Lmentor 猫源为底包并新增站点；jixiejishu/md5 导航收录（2.13），Darklessing/catvod 分发，2026-12-19 有更新。",
-      "size": 14299551,
-      "md5": "b0c640af1f2a53f70ff143b69dd14c68",
-      "declared_md5": "b0c640af1f2a53f70ff143b69dd14c68",
+      "size": 14484218,
+      "md5": "4c2a7f4cc7529ac6381cacb8311698da",
+      "declared_md5": "4c2a7f4cc7529ac6381cacb8311698da",
       "md5_match": true,
       "site_count": null,
       "runtime_status": "syntax_ok",
@@ -1319,9 +1319,9 @@
           "http_status": 200,
           "final_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
           "content_type": "text/plain",
-          "size": 14299551,
-          "md5": "b0c640af1f2a53f70ff143b69dd14c68",
-          "declared_md5": "b0c640af1f2a53f70ff143b69dd14c68",
+          "size": 14484218,
+          "md5": "4c2a7f4cc7529ac6381cacb8311698da",
+          "declared_md5": "4c2a7f4cc7529ac6381cacb8311698da",
           "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
@@ -1339,7 +1339,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 1231,
+          "elapsed_ms": 1590,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1355,9 +1355,9 @@
           "http_status": 200,
           "final_url": "https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js",
           "content_type": "text/plain",
-          "size": 14299551,
-          "md5": "b0c640af1f2a53f70ff143b69dd14c68",
-          "declared_md5": "b0c640af1f2a53f70ff143b69dd14c68",
+          "size": 14484218,
+          "md5": "4c2a7f4cc7529ac6381cacb8311698da",
+          "declared_md5": "4c2a7f4cc7529ac6381cacb8311698da",
           "md5_match": true,
           "md5_endpoint_http_status": 200,
           "attempts": 1,
@@ -1375,7 +1375,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 544,
+          "elapsed_ms": 424,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1436,7 +1436,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 321,
+          "elapsed_ms": 490,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1476,7 +1476,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 157,
+          "elapsed_ms": 212,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1516,7 +1516,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 271,
+          "elapsed_ms": 236,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1573,7 +1573,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 975,
+          "elapsed_ms": 1707,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"
@@ -1609,7 +1609,7 @@
             "=>"
           ],
           "validation_detail": "JS 特征校验通过",
-          "elapsed_ms": 307,
+          "elapsed_ms": 632,
           "runtime": {
             "status": "syntax_ok",
             "detail": "GitHub Actions 内 node --check 通过（未实跑）"

@@ -3,7 +3,7 @@
 已验证的猫爪 JS 整包源清单。把下表任意一条 `index.js.md5` 地址填入支持猫爪源的 App 即可；多个猫爪包不能合并进一个 TVBox config，所以这里发布的是可挑选的源清单，不是合并配置。
 
 - 清单地址：https://cdn.jsdelivr.net/gh/mengkings/maozhua-js@main/list.json
-- 最近验证：2026-12-31 14:11:02（北京时间）
+- 最近验证：2027-01-01 03:48:59（北京时间）
 - 结果：活 15 / 未确认 0 / 失效 3，共 18 家
 - 验证层级：①地址可达（失败间隔重试一次）②内容是真 JS 并计算 MD5。未实跑不可信 JS；站点数不编造。
 
@@ -23,7 +23,7 @@
 | 活 | 潇洒 | `https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5` | 4.72 MB | `5829743fc7af0e29a0f78230a89b4765` | xiaosag/hmtv 为主线，wangdacui003/hmtv 为同内容备用。 |
 | 活 | 彩豆猫源 | `https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5` | 33.78 MB | `0d9fbff34c753726a7e87458c0f3f808` | 导航标注为彩豆第三方项目；JS 包体积较大。 |
 | 活 | stymei 猫源 | `https://raw.githubusercontent.com/RenjianxinHsy/stymei/Jsnzkpg/index.js.md5` | 1.43 MB | `6d3590d5bb1d28d315cb15169a9934cd` | RenjianxinHsy/stymei 默认分支 Jsnzkpg 分发。 声明 MD5 与实际包不一致，App 兼容性待实测。 |
-| 活 | 路也迢迢 | `https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5` | 13.64 MB | `b0c640af1f2a53f70ff143b69dd14c68` | 以 Lmentor 猫源为底包并新增站点；jixiejishu/md5 导航收录（2.13），Darklessing/catvod 分发，2026-12-19 有更新。 |
+| 活 | 路也迢迢 | `https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5` | 13.81 MB | `4c2a7f4cc7529ac6381cacb8311698da` | 以 Lmentor 猫源为底包并新增站点；jixiejishu/md5 导航收录（2.13），Darklessing/catvod 分发，2026-12-19 有更新。 |
 | 活 | catbox 猫源 | `https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/index.js.md5` | 1.43 MB | `b3024164aaffc1c45879e68f750bfb0f` | xymn2023/catbox（140 star）分发，stymei 同系包；仓库 2026-06-25 后未更新，稳定性待观察。loveoil/stym-catvod 为同 MD5 同包备用。 |
 | 活 | 沐猫源 | `https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5` | 12.41 MB | `9e769b51e103b3329b9ac9226f79a852` | shawun2026/mumao-source 分发，2026-12-02 更新；star 较少、社区推荐证据较弱，作为新源观察收录。 |
 | 失效 | 豆儿猫源 | `https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5` | - | `-` | Darklessing/catvod 收录；未收录带公开账号密码的备用地址。 |
